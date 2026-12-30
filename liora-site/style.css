@@ -11,7 +11,8 @@
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{font:400 1rem/1.65 'Montserrat Variable',sans-serif;color:var(--murekkep);background:var(--zemin)}
 h1,h2,h3{font-family:'Playfair Variable',Georgia,serif;font-weight:500;line-height:1.18;text-wrap:balance}
-h1{font-size:clamp(2.2rem,4.2vw,3.8rem);line-height:1.12}
+h1{font-size:clamp(1.9rem,3.6vw,3.8rem);line-height:1.16}
+h1 span{display:block}
 h2{font-size:clamp(1.8rem,3vw,2.6rem)}
 a{color:inherit;text-underline-offset:.25em}
 img{display:block;max-width:100%;height:auto}
@@ -95,5 +96,6 @@ footer img{margin-bottom:8px}
   .giris-foto{height:auto;max-height:56vh}
   .surec img{width:100%;max-height:420px;object-fit:cover;object-position:50% 40%}
 }
+@media(max-width:900px){h1{font-size:min(8.2vw,3.2rem)}}
 @media(max-width:480px){.marka{font-size:1.05rem;gap:8px}.menu-dugme{padding:10px 12px}.dugme{flex:1 1 100%;text-align:center}.fotolar{grid-template-columns:1fr}.fotolar img{height:auto}details p{padding-right:16px}.hizmet-liste ul{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
