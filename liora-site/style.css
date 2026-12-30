@@ -58,6 +58,8 @@ details p{padding:0 48px 22px 0;color:var(--soluk);max-width:62ch}
 
 .danismanlar{background:var(--gri)}
 .danisman-izgara{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,112px);margin-top:44px}
+.danisman-izgara article{display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px;align-content:center}
+.danisman-izgara img{width:190px}
 .danisman-izgara h3{font-size:1.75rem}
 .unvan{color:var(--bronz);font-weight:600;margin-top:6px}
 
