@@ -15,3 +15,4 @@ Metinler Aile Danışma Merkezleri Yönetmeliği'ne (RG 7/11/2026, 33423) göre 
 - Hizmetler yalnızca bireysel, grup, çift ve aile danışmanlığı ile aile eğitimleri; "terapi", tanı, tedavi, test yok (m. 19, 27/2)
 - Çalışma saatleri izin belgesindeki gibi (m. 15/1)
 - Site, yayından önce il müdürlüğüne bildirilir (m. 14/2)
+- "Çocuk ve ergen danışmanlığı" m. 19/3'te açıkça sayılmıyor (metin "yetişkin birey" diyor). Merkezin kararıyla eklendi; il müdürlüğüne yazılı sorulması önerilir
