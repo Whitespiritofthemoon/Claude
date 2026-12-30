@@ -11,7 +11,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{font:400 1rem/1.65 'Montserrat Variable',sans-serif;color:var(--murekkep);background:var(--zemin)}
 h1,h2,h3{font-family:'Playfair Variable',Georgia,serif;font-weight:500;line-height:1.18;text-wrap:balance}
-h1{font-size:clamp(2.1rem,4vw,3.5rem)}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.08}
 h2{font-size:clamp(1.8rem,3vw,2.6rem)}
 a{color:inherit;text-underline-offset:.25em}
 img{display:block;max-width:100%;height:auto}
